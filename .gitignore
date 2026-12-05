@@ -1,0 +1,7 @@
+.venv/
+.pip-cache/
+.temp/
+__pycache__/
+*.pyc
+flagged/
+.env
